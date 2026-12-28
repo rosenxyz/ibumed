@@ -1,6 +1,31 @@
 // İBUMED site içerik verisi — İBUMED Blog Yayıncısı ile yönetilir.
 const IBUMED_STATIC_POSTS = [
   {
+    "slug": "sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri",
+    "date": "2026-12-28",
+    "title": "Sigortacılık Sektöründe Dijital Dönüşüm, Kariyer Fırsatları ve Girişimcilik Deneyimleri",
+    "excerpt": "Mezun Söyleşisi",
+    "category": "blog",
+    "tags": [
+      "İBUMED",
+      "BAİBÜ",
+      "BoluMeslekYüksekokulu",
+      "mezun"
+    ],
+    "image": "assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/kapak.jpg",
+    "body_md": " Mezunlarımızın deneyimleri, öğrencilerimizin geleceğine ışık tutuyor!\n\nBolu Meslek Yüksekokulu, BAİBÜ KARMER ve İBUMED iş birliğiyle düzenlenen “Sigortacılık Sektöründe Dijital Dönüşüm, Kariyer Fırsatları ve Girişimcilik Deneyimleri” başlıklı sektör söyleşisini gerçekleştirdik.\n\nMesleki bilgi, birikim ve deneyimlerini öğrencilerimizle paylaşan değerli mezunlarımız Mert Birincioglu, Ömür Şeker ve Tuba ŞEKER ’e, kıymetli katkılarından dolayı Banu Aktuna ‘ya gönülden teşekkür ederiz.\n\nEtkinliğin gerçekleştirilmesinde emeği geçen akademisyenlerimize ve katılım sağlayan öğrencilerimize de teşekkür ederiz.\n\nÜniversitemiz ile mezunlarımız arasındaki bağları güçlendirmeye, gençlerimizin kariyer yolculuklarına katkı sunmaya devam ediyoruz.\n\nMezuniyet bir son değil, ömür boyu süren bir bağdır.![](assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/icerik-1.jpg)",
+    "body_html": "<p>Mezunlarımızın deneyimleri, öğrencilerimizin geleceğine ışık tutuyor!</p>\n<p>Bolu Meslek Yüksekokulu, BAİBÜ KARMER ve İBUMED iş birliğiyle düzenlenen “Sigortacılık Sektöründe Dijital Dönüşüm, Kariyer Fırsatları ve Girişimcilik Deneyimleri” başlıklı sektör söyleşisini gerçekleştirdik.</p>\n<p>Mesleki bilgi, birikim ve deneyimlerini öğrencilerimizle paylaşan değerli mezunlarımız Mert Birincioglu, Ömür Şeker ve Tuba ŞEKER ’e, kıymetli katkılarından dolayı Banu Aktuna ‘ya gönülden teşekkür ederiz.</p>\n<p>Etkinliğin gerçekleştirilmesinde emeği geçen akademisyenlerimize ve katılım sağlayan öğrencilerimize de teşekkür ederiz.</p>\n<p>Üniversitemiz ile mezunlarımız arasındaki bağları güçlendirmeye, gençlerimizin kariyer yolculuklarına katkı sunmaya devam ediyoruz.</p>\n<p>Mezuniyet bir son değil, ömür boyu süren bir bağdır.<img src=\"assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/icerik-1.jpg\" alt=\"\"></p>\n",
+    "dateDisplay": "28 Aralık 2026",
+    "readingTime": 1,
+    "imageThumb": "assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/kapak-thumb.jpg",
+    "author": "İBUMED Yönetim Kurulu",
+    "title_en": "Digital Transformation, Career Opportunities, and Entrepreneurship Experiences in the Insurance Industry",
+    "excerpt_en": "Alumni Talk",
+    "body_md_en": "The experiences of our alumni shed light on the future of our students!\n\nWe hosted an industry talk titled “Digital Transformation, Career Opportunities, and Entrepreneurship Experiences in the Insurance Industry,” organized in collaboration with Bolu Vocational School, BAİBÜ KARMER, and İBUMED.\n\nWe extend our heartfelt thanks to our esteemed alumni Mert Birincioglu, Ömür Şeker, and Tuba ŞEKER for sharing their professional knowledge, expertise, and experiences with our students, as well as to Banu Aktuna for her valuable contributions.\n\nWe also thank our academics who contributed to organizing the event and our students who attended.\n\nWe continue to strengthen the bonds between our university and our alumni, and to contribute to the career journeys of our youth.\n\nGraduation is not an end, but a lifelong bond.![](assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/icerik-1.jpg)",
+    "body_html_en": "<p>The experiences of our alumni shed light on the future of our students!</p>\n<p>We hosted an industry talk titled “Digital Transformation, Career Opportunities, and Entrepreneurship Experiences in the Insurance Industry,” organized in collaboration with Bolu Vocational School, BAİBÜ KARMER, and İBUMED.</p>\n<p>We extend our heartfelt thanks to our esteemed alumni Mert Birincioglu, Ömür Şeker, and Tuba ŞEKER for sharing their professional knowledge, expertise, and experiences with our students, as well as to Banu Aktuna for her valuable contributions.</p>\n<p>We also thank our academics who contributed to organizing the event and our students who attended.</p>\n<p>We continue to strengthen the bonds between our university and our alumni, and to contribute to the career journeys of our youth.</p>\n<p>Graduation is not an end, but a lifelong bond.<img src=\"assets/images/posts/sigortacilik-sektorunde-dijital-donusum-kariyer-firsatlari-ve-girisimcilik-deneyimleri/icerik-1.jpg\" alt=\"\"></p>\n",
+    "publishedAt": "2026-12-28T13:08:27.860Z"
+  },
+  {
     "slug": "mudurnu-sureyya-astarci-myo-da-ibumed-de-gonulluluk-faaliyetleri-semineri-gerceklestirildi",
     "date": "2026-11-29",
     "title": "Mudurnu Süreyya Astarcı MYO’da “İBUMED’de Gönüllülük Faaliyetleri” Semineri Gerçekleştirildi",
